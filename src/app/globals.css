@@ -1,0 +1,54 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 36 20% 5%;
+    --foreground: 40 38% 93%;
+    --card: 36 16% 8%;
+    --card-foreground: 40 38% 93%;
+    --popover: 36 16% 8%;
+    --popover-foreground: 40 38% 93%;
+    --primary: 166 76% 65%;
+    --primary-foreground: 36 20% 5%;
+    --secondary: 36 10% 14%;
+    --secondary-foreground: 40 38% 93%;
+    --muted: 36 10% 14%;
+    --muted-foreground: 36 10% 64%;
+    --accent: 36 10% 18%;
+    --accent-foreground: 40 38% 93%;
+    --destructive: 0 88% 71%;
+    --destructive-foreground: 40 38% 98%;
+    --border: 36 10% 16%;
+    --input: 36 10% 16%;
+    --ring: 166 76% 65%;
+    --radius: 0.625rem;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  html,
+  body {
+    @apply bg-background text-foreground;
+    font-feature-settings: "ss01", "cv11";
+  }
+  body {
+    background-color: #0e0d0b;
+    color: #f5f1e6;
+  }
+}
+
+.num {
+  font-family: var(--font-mono), ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.02em;
+}
+
+.display {
+  font-family: var(--font-display), "Instrument Serif", ui-serif, serif;
+  letter-spacing: -0.02em;
+}
